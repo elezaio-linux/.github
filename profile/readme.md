@@ -1,24 +1,23 @@
 # Elezaio Linux
 
-A minimal Wayland desktop distribution built on Debian, powered by MangoWC.
+A minimal Wayland desktop distribution, powered by Fedora.
 
 ---
 
 ## Repositories
 
-| Repo | Description |
-|------|-------------|
-| [elezaio](https://github.com/elezaio-linux/elezaio) | Main distro — ISO build files and docs |
-| [elezaio-installer](https://github.com/elezaio-linux/elezaio-installer) | TUI installer |
-| [mango-rac](https://github.com/elezaio-linux/mango-rac) | MangoWC .rac package for Ractor |
-| [elezaio-linux.github.io](https://github.com/elezaio-linux/elezaio-linux.github.io) | Website |
+| Repository | Description | Status |
+| --- | --- | --- |
+| **[elezaio](https://github.com/elezaio-linux/elezaio)** | Main distro — ISO build files and documentation | In Progress |
+| **[elezaio-installer](https://github.com/elezaio-linux/elezaio-installer)** | TUI installer | In Progress |
+| **[elezaio-linux.github.io](https://github.com/elezaio-linux/elezaio-linux.github.io)** | Official website | Active |
 
 ---
 
-## Download
+## Download & Availability
 
-Get the latest ISO from [elezaio-linux/elezaio/releases](https://github.com/elezaio-linux/elezaio/releases).
+> **Status:** Currently in active development. Stay tuned for early preview ISOs and release announcements!
 
 ---
 
-Built with love by [yaman](https://github.com/CyberHuman-bot)
+Built with ❤️ by [Yaman](https://github.com/CyberHuman-bot)
